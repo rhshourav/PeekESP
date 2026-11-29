@@ -80,7 +80,7 @@ Three kinds of piece, one relay in the middle, and one pairing code that ties th
 
 ```mermaid
 flowchart LR
-    agents["<b>Agents</b> on the machines you watch<br/>Windows · Linux / DietPi · macOS · Raspberry Pi"]
+    agents["<b>Agents</b> on the machines you watch<br/>Windows · Linux / DietPi · macOS · Raspberry Pi · Synology"]
     relay[("<b>PeekESP relay</b><br/>holds the latest reading<br/>of each machine")]
     esp["<b>ESP32 display</b><br/>TTGO T-Display and other panels"]
     pid["<b>Raspberry Pi display</b><br/>TFT, OLED, e-paper, LCD, LED matrix"]
